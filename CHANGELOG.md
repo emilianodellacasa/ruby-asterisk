@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Security
+
+- Require `websocket-driver` `~> 0.9`: versions below 0.9.0 are affected by CVE-2026-140016 (critical), CVE-2026-140011, CVE-2026-140015, CVE-2026-144293 and CVE-2026-144294.
+
 ## [1.0.0] - 2026-07-25
 
 First release of the rewritten gem: three interfaces (AMI, ARI, AGI) on Ruby ≥ 3.1.

@@ -38,7 +38,7 @@ jobs:
           - '3.2'
           - '3.3'
           - '3.4'
-          - '4.0.1'
+          - '4.0'
           - head
     continue-on-error: ${{ endsWith(matrix.ruby, 'head') }}
     name: Ruby ${{ matrix.ruby }}
